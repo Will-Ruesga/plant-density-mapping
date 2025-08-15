@@ -1,0 +1,8 @@
+# Core
+numpy>=1.24
+opencv-python>=4.8
+matplotlib>=3.7
+
+# Drone control & video I/O
+djitellopy>=2.5
+av>=10.0   # PyAV (requires FFmpeg installed on system)
